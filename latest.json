@@ -1,8 +1,8 @@
 {
-  "version": "1.0.37",
-  "downloadUrl": "https://github.com/NguyeenLee/svn-fer-releases/releases/download/v1.0.37/LVN-Tools_V1.0.37_20261201.exe",
-  "sha256": "9333e9a11075fcb8ad6183f9cd248b991ae0e69645d2a85a997607f70b8b238f",
-  "notes": "",
-  "publishedUtc": "2026-12-01T11:52:27.6884322Z",
+  "version": "1.0.38",
+  "downloadUrl": "https://github.com/NguyeenLee/svn-fer-releases/releases/download/v1.0.38/LVN-Tools_V1.0.38_20261201.exe",
+  "sha256": "467ac5d827d993c2a8867c7d6d8f14cececed1a4e020fb96a142150f6771a82e",
+  "notes": "- Fixbug Smart Annotation\r\n- Update Preview 3D Slab Rebar",
+  "publishedUtc": "2026-12-01T14:49:00.4177793Z",
   "minRevit": "2022"
 }
