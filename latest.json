@@ -1,8 +1,8 @@
 {
-  "version": "1.0.36",
-  "downloadUrl": "https://github.com/NguyeenLee/svn-fer-releases/releases/download/v1.0.36/LVN-Tools_V1.0.36_20261126.exe",
-  "sha256": "c57728aaa565b1a6c74ed66e0df0877b00b5cf8a3785b3e707c6384a2c822f7b",
+  "version": "1.0.37",
+  "downloadUrl": "https://github.com/NguyeenLee/svn-fer-releases/releases/download/v1.0.37/LVN-Tools_V1.0.37_20261201.exe",
+  "sha256": "9333e9a11075fcb8ad6183f9cd248b991ae0e69645d2a85a997607f70b8b238f",
   "notes": "",
-  "publishedUtc": "2026-11-26T08:45:53.1033564Z",
+  "publishedUtc": "2026-12-01T11:52:27.6884322Z",
   "minRevit": "2022"
 }
